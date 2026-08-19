@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+build/
+dist/
+*.spec.bak
+
+# Contenido local de la memoria USB
+data/
+models/
+runtime/
+logs/
+backups/
+*.db
+*.sqlite3
+*.gguf
+
+# Configuración local
+.env
+config/local.toml
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
